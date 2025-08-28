@@ -38,7 +38,7 @@ export default function Shell({ blogs }: any) {
                         alt="Farmers in field"
                     />
                 </div>
-                <div className="absolute inset-0 bg-black/40 rounded-b-[100px]" />
+                <div className="absolute inset-0 bg-black/40 rounded-b-[50px] lg:rounded-b-[100px]" />
                 <div className="absolute bottom-2 left-4 lg:bottom-10 lg:left-20 text-white">
                     <div className="flex flex-col items-left p-[20px]">
                         <div className="flex items-center gap-2 text-sm ">
