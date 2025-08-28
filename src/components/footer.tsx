@@ -1,7 +1,9 @@
 'use client'
 import { Title } from "@mantine/core";
+import { FacebookIcon, InstagramIcon, LinkedinIcon, TwitterIcon, XIcon } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import SocialLinks from "./SocialLinks";
 export default function Footer() {
 
 
@@ -49,12 +51,7 @@ export default function Footer() {
                         <div><i className="fas fa-phone"></i> +254703363464</div>
                         <div><i className="fas fa-envelope"></i> omar@farmerskonnect.org</div>
                         <div><i className="fas fa-envelope"></i> info@farmerskonnect.org</div>
-                        <div className="footer-icons">
-                            <a href="#"><i className="fab fa-facebook-f"></i></a>
-                            <a href="#"><i className="fab fa-instagram"></i></a>
-                            <a href="#"><i className="fab fa-tiktok"></i></a>
-                            <a href="#"><i className="fab fa-twitter"></i></a>
-                        </div>
+                        <SocialLinks />
                     </div>
 
                 </div>
