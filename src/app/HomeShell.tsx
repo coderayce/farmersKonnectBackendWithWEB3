@@ -29,7 +29,7 @@ const LandToLease = () => {
       ref={fadeLeftRef}
     >
       <div className="flex flex-col lg:flex-row gap-4 justify-between items-center relative w-full">
-        <div className="flex flex-col gap-2 w-full lg:w-[35%] lg:my-auto">
+        <div className="flex flex-col gap-2 w-full flex-grow lg:w-[35%] lg:my-auto">
           {/* Section Title */}
           <div className="mb-6 lg:mb-12 flex gap-1 items-center">
             <h2 className="text-sm text-gray-400 tracking-widest uppercase mb-2"> LANDS FOR LEASING</h2>
@@ -54,7 +54,7 @@ const LandToLease = () => {
           </div>
         </div>
 
-        <div className="flex flex-col lg:flex-row gap-2 w-full lg:w-[65%]">
+        <div className="flex flex-col lg:flex-row gap-2 w-full lg:w-[700px]">
           <div
             className="flex flex-col gap-1 fade-down relative overflow-hidden bg-cover bg-no-repeat"
             ref={fadeDownRef}
@@ -136,8 +136,6 @@ const LandToLease = () => {
   );
 };
 
-
-
 const Blogs = ({ blogs }: any) => {
 
   const fadeLeftRef = useIntersectionObserver({ threshold: 0.1 });
@@ -185,7 +183,7 @@ const Blogs = ({ blogs }: any) => {
   return (
     <div className='container mx-auto  flex flex-col justify-center mt-[20px] lg:mt-[50px]'>
       <div className="container mx-auto  flex justify-center items-center">
-        <div className="w-full lg:w-[80%] px-2">
+        <div className="w-full">
           <div className="relative w-full fade-left" ref={fadeLeftRef}>
             <div className="flex justify-center items-center w-full uppercase">
               <Title order={2} py="md" className="text-center">Discover our latest trending blogs</Title>
@@ -199,7 +197,6 @@ const Blogs = ({ blogs }: any) => {
   );
 };
 
-
 export default function HomeShell({ blogs }: any) {
 
   const fadeLeftRef = useIntersectionObserver({ threshold: 0.1 });
@@ -208,35 +205,31 @@ export default function HomeShell({ blogs }: any) {
 
 
   return (
-    <div className="min-h-screen bg-white flex justify-center flex-col overflow-x-hidden">
+    <div className="min-h-screen bg-white flex flex-col overflow-x-hidden"> {/* Removed justify-center here */}
 
       {/* Hero Section */}
-      <div className="relative h-[50vh] md:h-[50vh] lg:h-[60vh] container mx-auto bg-white">
-        <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat">
+      <div className="relative h-[50vh] md:h-[50vh] lg:h-[60vh] w-full mx-auto bg-white"> {/* Removed container class here to let video span full width */}
+        <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat w-full h-full"> {/* Ensures div also takes full height */}
           <video
             src="/videos/canolavideo.mp4"
             autoPlay
             muted
             loop
             playsInline
-            className="h-[50vh] md:h-[50vh] lg:h-[60vh] w-full object-cover"
+            className="h-full w-full object-cover" // Ensure video takes full height and width of its parent
           />
         </div>
 
         <div className="absolute inset-0 bg-black/40 rounded-b-[50px] lg:rounded-b-[100px]" />
-        <div className="absolute bottom-6 w-full lg:bottom-10  text-white">
-          <div className="flex flex-col items-center justify-center w-full gap-2 p-[20px]">
-            <div className="flex items-center justify-center w-[268px] h-[30px] border border-white text-white text-sm font-semibold tracking-wide">
+        <div className="absolute bottom-6 w-full lg:bottom-10 text-white px-4 sm:px-6 lg:px-8"> {/* Added responsive padding */}
+          <div className="flex flex-col items-center justify-center w-full gap-2 sm:gap-4"> {/* Increased gap for small screens */}
+            <div className="w-[200px] sm:w-[268px] h-[30px] border border-white text-white text-xs sm:text-sm font-semibold tracking-wide flex items-center justify-center text-center"> {/* Responsive width for the badge */}
               WE ARE FARMERS' KONNECT
             </div>
-            <Title order={2} component="div" className="text-center">Transforming farming through contract farming for oil crops 🌱</Title>
+            <Title order={2} component="h1" className="text-xl sm:text-3xl md:text-4xl lg:text-5xl text-center font-extrabold leading-tight">Transforming farming through contract farming for oil crops 🌱</Title> {/* Responsive font sizes, h1 for SEO */}
           </div>
         </div>
       </div>
-
-
-
-
 
       <div className="relative p-[20px] h-fit  w-full md:w-[80%] mx-auto">
         <Title order={2} py="lg" className="text-center uppercase">
@@ -299,14 +292,11 @@ export default function HomeShell({ blogs }: any) {
         </div>
       </div>
 
-
-
       <LandToLease />
 
-      <div className="relative mt-[20px] lg:mt-[50px]">
-        <AboutSection />
 
-      </div>
+      <AboutSection />
+
 
       <Blogs blogs={blogs} />
       <Footer />

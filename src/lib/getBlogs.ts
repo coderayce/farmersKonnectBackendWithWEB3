@@ -97,7 +97,7 @@ const blogs = [
       </article>`,
         dateUpdated: "Friday, 4 October, 2024",
         buttonText: "LEARN MORE",
-        img: "https://canolainfo.org/media/files/canola/images/canola-field.jpg",
+        img: "https://www.cargillag.ca/image/1432259306560/regina-crush-promo-image.PNG?v=1718742464000",
     },
     {
         id: "2",

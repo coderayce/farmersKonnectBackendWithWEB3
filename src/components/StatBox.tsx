@@ -6,9 +6,11 @@ interface StatBoxProps {
   finalValue: number;
   label: string;
   number: number;
+  bg: string;
+  color: string;
 }
 
-export function StatBox({ finalValue, label, number }: StatBoxProps) {
+export function StatBox({ finalValue, label, number, bg, color }: StatBoxProps) {
   const [count, setCount] = useState(0);
   const [hasStarted, setHasStarted] = useState(false); // Track if animation has started
   const duration = 2000; // Total animation duration in milliseconds
@@ -58,9 +60,10 @@ export function StatBox({ finalValue, label, number }: StatBoxProps) {
   }, []);
 
   return (
-    <div ref={statRef} className={`stat-box stat-box${number} text-center rounded-md shadow-md`}>
-      <h3 className="text-3xl font-bold">{count}+</h3>
-      <p className="text-lg text-gray-600">{label}</p>
+
+    <div ref={statRef} className={`${bg} ${color} rounded-lg shadow p-4 text-center h-[120px]`}>
+      <h3 className={`text-3xl font-extrabold ${color}`}>{count}+</h3>
+      <p className={`${number==2? color : "text-gray-600"} text-lg`}>{label}</p>
     </div>
   );
 }

@@ -12,7 +12,7 @@ export default function Home() {
             "Dive into the advancements in canola farming, from sustainable practices to technological innovations, ensuring better yields and healthier crops.",
         dateUpdated: "Friday, 4 October, 2024",
         buttonText: "LEARN MORE",
-        img: "https://canolainfo.org/media/files/canola/images/canola-field.jpg",
+        img: "https://www.cargillag.ca/image/1432259306560/regina-crush-promo-image.PNG?v=1718742464000",
     },
     {
         id: 2,

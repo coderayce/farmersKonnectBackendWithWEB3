@@ -86,7 +86,7 @@ export default function Shell({ blogs }: any) {
                                     <p className="text-gray-600 mb-6 text-[14px]">{property.description}</p>
                                     <div className="w-full flex justify-center">
                                         <Link
-                                            href={`/blogs/${property.id}`}
+                                            href={`/blogs/1`}
                                             className="bg-gray-800 text-white py-3 px-8 text-sm font-semibold hover:bg-gray-900 transition lg:block"
                                         >
                                            {clientText || '...'}
