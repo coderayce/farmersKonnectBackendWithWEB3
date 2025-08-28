@@ -36,12 +36,11 @@ const LandToLease = () => {
             <div className="h-0.5 bg-gray-300 w-[100px]" />
           </div>
 
-          <h1 className="text-[38px] ">EXPLORE LANDS TO LEASE</h1>
-
+          <Title order={2} py="md" className=" uppercase">EXPLORE LANDS TO LEASE</Title>
           {/* Description */}
-          <p className="text-[14px] text-gray-600 mb-6 max-w-xl">
+          <Text size="md" className="text-gray-600 mb-6 max-w-xl">
             Farmers konnect connects you to premium land leasing opportunities across the coastal region. Whether you’re looking for commercial spaces, agricultural ventures, or residential developments, our portfolio offers prime locations tailored to your needs.
-          </p>
+          </Text>
 
           {/* Button */}
           <div className="lg:mb-12 hidden lg:flex">
@@ -165,12 +164,12 @@ const Blogs = ({ blogs }: any) => {
       {/* Content */}
       <div className="p-6">
         <h2 className="text-[27px] uppercase">{property.title}</h2>
-        <p className="text-gray-600 mb-6 text-[14px]">{property.description}</p>
+        <Text size="md" className="text-gray-600 py-6 ">{property.description}</Text>
 
         {/* Button */}
-        <div className="w-full flex justify-center">
+        <div className="w-full flex justify-center mt-4">
           <Link
-            href={`/blogs/${property.id}`}
+            href={`/blogs/1`}
             className="bg-green-800 text-white py-3 px-8 text-sm font-semibold hover:bg-green-900 transitionc lg:block rounded-sm"
           >
             {clientText || '...'}

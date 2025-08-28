@@ -38,7 +38,7 @@ export default function Footer() {
                     <div className="list">
                         <a href="#">About</a>
                         <a href="#">Blog</a>
-                        <a href="#">Jobs</a>
+                        {/* <a href="#">Jobs</a> */}
                         <a href="#">Partners</a>
                     </div>
 
