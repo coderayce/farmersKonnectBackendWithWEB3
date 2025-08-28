@@ -27,18 +27,17 @@ export default function Shell({ blogs }: any) {
 
     return (
         <>
-           {/* Hero Section */}
-           <div className="relative h-[30vh] md:h-[50vh] lg:h-[60vh] container mx-auto bg-white ">
-                <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat">
+            {/* Hero Section */}
+
+            <div className="relative h-[50vh] md:h-[50vh] lg:h-[60vh] w-full mx-auto bg-white">
+                <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat w-full h-full">
                     <Image
                         src={currentBlog?.img}
-                        alt="Farmers in field"
                         fill
-                        className="object-cover transition duration-300 ease-in-out hover:scale-110 rounded-b-[50px] lg:rounded-b-[100px]"
-
+                        className="object-cover transition duration-300 ease-in-out rounded-b-[50px] lg:rounded-b-[100px]"
+                        alt="Farmers in field"
                     />
                 </div>
-
                 <div className="absolute inset-0 bg-black/40 rounded-b-[100px]" />
                 <div className="absolute bottom-2 left-4 lg:bottom-10 lg:left-20 text-white">
                     <div className="flex flex-col items-left p-[20px]">
@@ -57,7 +56,7 @@ export default function Shell({ blogs }: any) {
             <div className="p-[20px] mt-[50px] overflow-hidden flex gap-4 justify-center relative w-full">
                 <div className="w-full md:w-[80%]">
                     <div className="flex flex-col gap-4 fade-left justify-center" ref={fadeLeftRef}>
-                     
+
                         <div className="w-full flex flex-col gap-4">
                             <div className="flex w-full items-center h-fit">
                                 <div dangerouslySetInnerHTML={{ __html: currentBlog?.mainContent }} />
@@ -89,7 +88,7 @@ export default function Shell({ blogs }: any) {
                                             href={`/blogs/1`}
                                             className="bg-gray-800 text-white py-3 px-8 text-sm font-semibold hover:bg-gray-900 transition lg:block"
                                         >
-                                           {clientText || '...'}
+                                            {clientText || '...'}
                                         </Link>
                                     </div>
                                 </div>
@@ -98,7 +97,7 @@ export default function Shell({ blogs }: any) {
                     </div>
                 </div>
             </div>
-            
+
             <Footer />
         </>
     );

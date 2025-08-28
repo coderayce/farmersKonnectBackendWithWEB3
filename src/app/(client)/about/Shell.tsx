@@ -17,17 +17,15 @@ export default function Shell() {
         <div className="min-h-screen bg-white flex justify-center flex-col overflow-x-hidden">
 
             {/* Hero Section */}
-            <div className="relative h-[30vh] md:h-[50vh] lg:h-[60vh] container mx-auto bg-white ">
-                <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat">
+            <div className="relative h-[50vh] md:h-[50vh] lg:h-[60vh] w-full mx-auto bg-white">
+                <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat w-full h-full">
                     <Image
                         src="/images/about.webp"
-                        alt="Farmers in field"
                         fill
-                        className="object-cover transition duration-300 ease-in-out hover:scale-110 rounded-b-[50px] lg:rounded-b-[100px]"
-
+                        className="object-cover transition duration-300 ease-in-out rounded-b-[50px] lg:rounded-b-[100px]"
+                        alt="Farmers in field"
                     />
                 </div>
-
                 <div className="absolute inset-0 bg-black/40 rounded-b-[100px]" />
                 <div className="absolute bottom-2 left-4 lg:bottom-10 lg:left-20 text-white">
                     <div className="flex flex-col items-left p-[20px]">
@@ -43,7 +41,6 @@ export default function Shell() {
                 </div>
             </div>
 
-
             {/* Main Content */}
             <div className='container mx-auto md:px-6 flex flex-col justify-center'>
                 <div className="flex w-full justify-center my-0 py-0 lg:h-[150px]">
@@ -53,7 +50,7 @@ export default function Shell() {
                         </div>
                         <div className="flex items-right">
                             <p className="text-gray-900 text-bold text-lg max-w-xl mx-auto fade-right" ref={fadeRightRef}>
-                            At Farmers' Konnect, we specialize in contract farming for oil crops and offer comprehensive land leasing services tailored to meet your agricultural needs.
+                                At Farmers' Konnect, we specialize in contract farming for oil crops and offer comprehensive land leasing services tailored to meet your agricultural needs.
                             </p>
                         </div>
 
