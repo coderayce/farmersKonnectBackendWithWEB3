@@ -145,7 +145,7 @@ const Blogs = ({ blogs }: any) => {
   }, []);
 
   const cards = blogs.map((property: any) => (
-    <div className="bg-white text-center h-[500px] flex items-center justify-center lg:ml-[15px] px-5 mx-auto flex-col  overflow-hidden bg-cover bg-no-repeat"  > {/* Center card */}
+    <div className="bg-white text-center h-[600px] flex items-center justify-center lg:ml-[15px] px-5 mx-auto flex-col  overflow-hidden bg-cover bg-no-repeat"  > {/* Center card */}
       {/* Image */}
       <Image
         src={property.img}

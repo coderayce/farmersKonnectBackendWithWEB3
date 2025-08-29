@@ -148,7 +148,7 @@ export default function Header() {
                                         onClick={() => setOpened(true)}
                                         className="ml-4 hidden lg:flex w-fit py-1 px-2 rounded-sm cursor-pointer border-[1px] border-[#16A34A] text-[#16A34A] bg-white text-[14px]"
                                     >
-                                        GET IN TOUCH
+                                        GET STARTED
                                     </button>
                                 )}
                             </>
@@ -244,7 +244,7 @@ export default function Header() {
                                                     color="#ffff"
                                                     c="#16A34A"
                                                 >
-                                                    Create an account
+                                                    GET STARTED
                                                 </Button>
                                             </div>
 
