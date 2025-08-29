@@ -245,7 +245,7 @@ export default function HomeShell({ blogs }: any) {
             </Text>
             <div className="flex justify-center">
               <Link
-                href="/listings"
+                href="/contract-farming"
                 className="w-fit bg-green-800 text-white text-center uppercase py-3 px-8 text-sm font-semibold hover:bg-green-900 transition rounded-sm"
               >
                 I want to get in contract
@@ -263,7 +263,7 @@ export default function HomeShell({ blogs }: any) {
             </Text>
             <div className="flex justify-center">
               <Link
-                href="/listings"
+                href="/investors"
                 className="w-fit bg-green-800 text-white text-center uppercase py-3 px-8 text-sm font-semibold hover:bg-green-900 transition rounded-sm"
               >
                 I invest in farms
