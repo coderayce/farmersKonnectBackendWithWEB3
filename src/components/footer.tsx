@@ -39,8 +39,8 @@ export default function Footer() {
                 <div className="footer-column">
                     <h3>COMPANY</h3>
                     <div className="list">
-                        <a href="#">About</a>
-                        <a href="#">Blog</a>
+                        <Link href="/about">About</Link>
+                        <Link href="/blogs/1">Blog</Link>
                         {/* <a href="#">Jobs</a> */}
                         <a href="#">Partners</a>
                     </div>
@@ -49,9 +49,9 @@ export default function Footer() {
                 <div className="footer-column">
                     <h3>GET IN TOUCH</h3>
                     <div className="list">
-                        <div><i className="fas fa-phone"></i> +254703363464</div>
-                        <div><i className="fas fa-envelope"></i> omar@farmerskonnect.org</div>
-                        <div><i className="fas fa-envelope"></i> info@farmerskonnect.org</div>
+                        <a href="tel:+254703363464"><i className="fas fa-phone"></i> +254703363464</a>
+                        <a href="mailto:omar@farmerskonnect.org"><i className="fas fa-envelope"></i> omar@farmerskonnect.org</a>
+                         <a href="mailto:info@farmerskonnect.org"><i className="fas fa-envelope"></i> info@farmerskonnect.org</a>
                         <SocialLinks />
                     </div>
 
