@@ -132,14 +132,14 @@ export default function Shell() {
                     </ul>
 
                     <div className="bg-green-100 p-6 rounded-lg mb-12">
-                        <h3 className="text-3xl font-extrabold text-green-900 mb-4 text-center">Take the Next Step Towards a Greener Future!</h3>
+                        <h3 className="text-2xl font-extrabold text-green-900 mb-4 text-center">Take the Next Step Towards a Greener Future!</h3>
                         <ul className="list-none space-y-4 text-center">
                             <li>
-                                <p className="text-xl font-bold text-green-800">Become a Canola Investor:</p>
+                                <p className="text-lg font-bold text-green-800">Become a Canola Investor:</p>
                                 <p className="  text-gray-700">Fuel Kenya's edible oil revolution and earn attractive returns.</p>
                             </li>
                             <li>
-                                <p className="text-xl font-bold text-green-800">Learn More: <Link href="/contact" className="text-blue-600 hover:underline">Contact us</Link> today to explore investment opportunities.</p>
+                                <p className="text-lg font-bold text-green-800">Learn More: <a href="tel:+254703363464" className="text-blue-600 hover:underline">Contact us</a> today to explore investment opportunities.</p>
                             </li>
                         </ul>
                     </div>
