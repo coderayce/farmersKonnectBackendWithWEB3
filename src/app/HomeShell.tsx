@@ -25,7 +25,7 @@ const LandToLease = () => {
 
   return (
     <div
-      className="relative p-[20px] h-fit lg:h-[550px] mt-[20px] lg:mt-[50px] w-full md:w-[80%] mx-auto fade-left"
+      className="relative p-[20px] h-fit lg:h-[550px] mt-[20px] lg:my-12 w-full md:w-[80%] mx-auto fade-left"
       ref={fadeLeftRef}
     >
       <div className="flex flex-col lg:flex-row gap-4 justify-between items-center relative w-full">

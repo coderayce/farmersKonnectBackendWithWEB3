@@ -9,7 +9,7 @@ export default function AboutSection() {
   const fadeRightRef = useIntersectionObserver({ threshold: 0.1 });
 
   return (
-    <section id="about" className=" h-fit  w-full md:w-[80%] mx-auto bg-white lg:mt-12">
+    <section id="about" className=" h-fit p-[20px]  w-full md:w-[80%] mx-auto bg-white ">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
         {/* Left Image */}
         <div className="flex justify-center">

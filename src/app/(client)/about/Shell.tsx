@@ -42,24 +42,22 @@ export default function Shell() {
             </div>
 
             {/* Main Content */}
-            <div className='container mx-auto md:px-6 flex flex-col justify-center'>
-                <div className="flex w-full justify-center my-0 py-0 lg:h-[150px]">
-                    <div className="pt-4 lg:pt-8 flex flex-col w-[90%] md:w-[80%] lg:flex-row justify-center md:justify-between gap-2">
-                        <div className="hidden lg:flex flex-col text-center lg:text-left lg:ml-[100px] ">
-                            <Title order={1} className="text-3xl font-bold  text-green-900 fade-left lg:py-4" ref={fadeLeftRef}>ABOUT US</Title>
-                        </div>
-                        <div className="flex items-right">
-                            <p className="text-gray-900 text-bold text-lg max-w-xl mx-auto fade-right" ref={fadeRightRef}>
-                                At Farmers' Konnect, we specialize in contract farming for oil crops and offer comprehensive land leasing services tailored to meet your agricultural needs.
-                            </p>
-                        </div>
 
+            <div className="flex w-full justify-center my-0 p-[20px] lg:h-[150px]">
+                <div className="pt-4 lg:pt-8 flex flex-col w-[90%] md:w-[80%] lg:flex-row justify-center md:justify-between gap-2">
+                    <div className="hidden lg:flex flex-col text-center lg:text-left lg:ml-[100px] ">
+                        <Title order={1} className="text-3xl font-bold  text-green-900 fade-left lg:py-4" ref={fadeLeftRef}>ABOUT US</Title>
                     </div>
+                    <div className="flex items-right">
+                        <p className="text-gray-900 text-bold text-lg max-w-xl mx-auto fade-right" ref={fadeRightRef}>
+                            At Farmers' Konnect, we specialize in contract farming for oil crops and offer comprehensive land leasing services tailored to meet your agricultural needs.
+                        </p>
+                    </div>
+
                 </div>
-                <AboutSection />
-
-
             </div>
+            <AboutSection />
+
             <Footer />
         </div>
     )
