@@ -1,8 +1,8 @@
 import { library } from '@fortawesome/fontawesome-svg-core';
 import { faLocationCrosshairs, faSquarePersonConfined, faBlog, faMapPin, faUser, faUmbrellaBeach, faLocationDot, faAnglesLeft, faPlus, faCirclePlus, faXmark, faSpinner, faAnglesRight, faBars, faTrashCan, faAngleRight, faAngleDown, faArrowsToDot, faCircleInfo, faAngleUp, faHouse, faPlaneDeparture, faBolt, faHollyBerry } from '@fortawesome/free-solid-svg-icons';
-import { faWhatsapp } from '@fortawesome/free-brands-svg-icons'; // Import from brands pack
+import { faTiktok, faWhatsapp } from '@fortawesome/free-brands-svg-icons'; // Import from brands pack
 
-library.add(faLocationCrosshairs, faSquarePersonConfined, faBlog, faMapPin, faUser, faWhatsapp, faUmbrellaBeach, faLocationDot, faAnglesLeft, faPlus, faCirclePlus, faXmark, faSpinner, faAnglesRight, faBars, faTrashCan, faAngleRight, faAngleDown, faArrowsToDot, faCircleInfo, faAngleUp, faHouse, faPlaneDeparture, faBolt, faHollyBerry);
+library.add(faTiktok, faLocationCrosshairs, faSquarePersonConfined, faBlog, faMapPin, faUser, faWhatsapp, faUmbrellaBeach, faLocationDot, faAnglesLeft, faPlus, faCirclePlus, faXmark, faSpinner, faAnglesRight, faBars, faTrashCan, faAngleRight, faAngleDown, faArrowsToDot, faCircleInfo, faAngleUp, faHouse, faPlaneDeparture, faBolt, faHollyBerry);
 
 export default {
   faUser,
@@ -29,5 +29,7 @@ export default {
   faUmbrellaBeach,
   faMapPin,
   faSquarePersonConfined,
-  faLocationCrosshairs
+  faLocationCrosshairs,
+  faTiktok
+
 };

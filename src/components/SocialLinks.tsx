@@ -1,10 +1,13 @@
+import fontawesome from "@/(icons)/fontawesome";
+import { faXTwitter } from "@fortawesome/free-brands-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { Facebook, Instagram, Linkedin, Twitter, XIcon } from "lucide-react";
 
 export default function SocialLinks() {
   return (
     <div className="flex items-center gap-4 mt-6">
       <a
-        href="#"
+        href="https://www.facebook.com/profile.php?id=61579963171831&mibextid=ZbWKwL"
         aria-label="Facebook"
         className="w-10 h-10 flex items-center justify-center rounded-full  text-green-600 bg-gray-100 hover:bg-blue-600 hover:text-white transition-colors shadow"
       >
@@ -14,9 +17,9 @@ export default function SocialLinks() {
       <a
         href="#"
         aria-label="Instagram"
-        className="w-10 h-10 flex items-center justify-center rounded-full  text-green-600 bg-gray-100 hover:bg-pink-900 hover:text-white transition-colors shadow"
+        className="w-10 h-10 flex items-center justify-center rounded-full  text-green-600 bg-gray-100 hover:bg-gray-900 hover:text-white transition-colors shadow"
       >
-        <Instagram size={18} />
+       <FontAwesomeIcon icon={fontawesome.faTiktok}  />
       </a>
 
       <a
@@ -36,7 +39,7 @@ export default function SocialLinks() {
         rel="noopener noreferrer"
         className="w-10 h-10 flex items-center justify-center rounded-full  text-green-600 hover:bg-black bg-gray-100 hover:text-white transition-colors shadow"
       >
-        <XIcon size={18} />
+        <FontAwesomeIcon icon={faXTwitter} />
       </a>
     </div>
   );

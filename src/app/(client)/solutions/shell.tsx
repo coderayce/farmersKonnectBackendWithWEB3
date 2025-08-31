@@ -21,7 +21,7 @@ export default function Shell() {
             id: 1,
             title: "Seed Solutions",
             description: "Creating a bridge between farmers and the seed value chain.",
-            image: "/images/canola-seeds.jfif",
+            image: "/images/canola-seeds.webp",
 
         },
         {
@@ -72,7 +72,7 @@ export default function Shell() {
 
 
             {/* Main Content */}
-            <div className='w-full md:w-[80%] mx-auto flex flex-col justify-center'>
+            <div className='w-full md:w-[80%] mx-auto flex flex-col justify-center px-2'>
                 <div className="flex w-full justify-center my-0 py-0 lg:h-[150px]">
                     <div className="py-4 lg:pt-8 flex flex-col w-[90%] md:w-[80%] lg:flex-row justify-center md:justify-between gap-2">
                         <div className="hidden lg:flex flex-col text-center lg:text-left lg:ml-[100px] ">
