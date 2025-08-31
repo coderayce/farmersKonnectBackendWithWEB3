@@ -4,6 +4,7 @@ import AppointmentModal from './AppointmentModal';
 import { useEffect, useState } from 'react';
 import { formatNumberWithCommas } from '@/utils/priceformat';
 import { useWindowScroll } from '@mantine/hooks';
+import { handleWhatsApp } from '@/utils/handleWhatsapp';
 
 export default function CTA() {
 
@@ -17,9 +18,7 @@ export default function CTA() {
             setLastY(scroll.y);
         }
     }, [scroll.y, lastY]);
-    const handleWhatsApp = () => {
-        window.open(`https://wa.me/+254703363464`, '_blank');
-    };
+
     return (
         <div className="flex">
         <Portal>
