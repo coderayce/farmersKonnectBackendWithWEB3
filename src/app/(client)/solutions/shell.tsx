@@ -19,21 +19,22 @@ export default function Shell() {
     const slides = [
         {
             id: 1,
-            title: "Market Access",
-            description: "Connecting farmers to stable and lucrative markets.",
-            image: "/images/canolafarming.jpg",
+            title: "Seed Solutions",
+            description: "Creating a bridge between farmers and the seed value chain.",
+            image: "/images/canola-seeds.jfif",
+
         },
         {
             id: 2,
             title: "Expert Guidance",
             description: "Expert guidance tailored to your farm's unique needs.",
-            image: "/images/canolafarming.jpg",
+            image: "/images/agronomist.png",
         },
         {
             id: 3,
-            title: "Seed Solutions",
-            description: "Creating a bridge between farmers and the seed value chain.",
-            image: "/images/canolafarming.jpg",
+            title: "Market Access",
+            description: "Connecting farmers to stable and lucrative markets.",
+            image: "https://www.cargillag.ca/image/1432259306560/regina-crush-promo-image.PNG?v=1718742464000",
         }
     ]
 
@@ -71,7 +72,7 @@ export default function Shell() {
 
 
             {/* Main Content */}
-            <div className='container mx-auto px-6 flex flex-col justify-center'>
+            <div className='w-full md:w-[80%] mx-auto flex flex-col justify-center'>
                 <div className="flex w-full justify-center my-0 py-0 lg:h-[150px]">
                     <div className="py-4 lg:pt-8 flex flex-col w-[90%] md:w-[80%] lg:flex-row justify-center md:justify-between gap-2">
                         <div className="hidden lg:flex flex-col text-center lg:text-left lg:ml-[100px] ">
@@ -86,13 +87,8 @@ export default function Shell() {
 
                     </div>
                 </div>
-                <div className="container mx-auto  flex justify-center items-center">
-                    <div className="w-full lg:w-[80%] px-2">
-                        {/* Carousel */}
-                        <CustomCarousel cards={cards} />
 
-                    </div>
-                </div>
+                <CustomCarousel cards={cards} />
 
 
 

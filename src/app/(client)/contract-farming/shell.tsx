@@ -31,7 +31,7 @@ return (
                     <div className="flex items-center gap-2 text-sm ">
                         <Link href="/" className="hover:underline">FARMERS' KONNECT | HOME</Link>
                         <span>›</span>
-                        <span className="text-green-400">CONTRACT FARMING</span>
+                        <span className="text-green-400 hidden md:flex">CONTRACT FARMING</span>
                     </div>
                     <Title order={1} component="div" className="hidden md:flex"> <span className="text-white ">CONTRACT FARMING</span></Title>
                     <Title order={2} component="div" className="flex md:hidden"> <span className="text-white ">CONTRACT FARMING</span></Title>

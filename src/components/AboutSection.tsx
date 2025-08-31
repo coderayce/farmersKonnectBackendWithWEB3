@@ -47,10 +47,10 @@ export default function AboutSection() {
 
         {/* Right Stats */}
         <div className="grid grid-cols-2 gap-4 justify-center">
-          <StatBox finalValue={113} label="Contracts Done" number={0} bg="bg-[#f5f5f5]" color="text-gray-900" />
-          <StatBox finalValue={355} label="Satisfied Clients" number={2} bg="bg-[#10500e]" color="text-white" />
-          <StatBox finalValue={718} label="Land Leased" number={3} bg="bg-[#d6f0d5]" color="text-gray-900" />
-          <StatBox finalValue={54} label="Available listings" number={4} bg="bg-[#f5f5f5]" color="text-gray-900" />
+          <StatBox finalValue={53} label="Farmers Onboarded" number={0} bg="bg-[#f5f5f5]" color="text-gray-900" />
+          <StatBox finalValue={10} label="Market Access" number={2} bg="bg-[#10500e]" color="text-white" />
+          <StatBox finalValue={38} label="Land Leased" number={3} bg="bg-[#d6f0d5]" color="text-gray-900" />
+          <StatBox finalValue={17} label="Available listings" number={4} bg="bg-[#f5f5f5]" color="text-gray-900" />
 
         </div>
       </div>

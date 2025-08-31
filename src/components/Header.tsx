@@ -23,6 +23,7 @@ export default function Header() {
         top: '0'
 
     });
+    
     const [lastScrollY, setLastScrollY] = useState(0);
     const [opened, setOpened] = useState(false);
     const [firstblogid, setFirstBlogId] = useState<any>(1);

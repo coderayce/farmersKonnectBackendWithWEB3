@@ -6,9 +6,9 @@ import useIntersectionObserver from "@/hooks/useIntersectionObserver";
  const SolutionCard = ({ slide }: any) => {
     const fadeDownRef = useIntersectionObserver({ threshold: 0.01 });
     return (
-        <div className="flex items-center justify-center lg:ml-[30px] h-[400px]">
+        <div className="flex items-center justify-center lg:ml-[30px] h-[480px]">
             <div
-                className="bg-green-600 w-full md:w-[320px] overflow-hidden  lg:ml-1 h-full"
+                className="bg-green-600 w-full md:w-[400px] overflow-hidden  lg:ml-1 h-full"
                 style={{
                     borderBottomLeftRadius: "80px",
                     borderBottomRightRadius: "80px",
