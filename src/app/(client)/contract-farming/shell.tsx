@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { Title } from '@mantine/core'
 import useIntersectionObserver from '@/hooks/useIntersectionObserver'
 import Footer from '@/components/footer'
+import { register } from '@/utils/getStarted'
 
 export default function Shell() {
 
@@ -149,7 +150,7 @@ return (
                             <h3 className="text-xl font-bold text-green-700 mb-4">For Farmers:</h3>
                             <ul className="list-disc list-inside space-y-3 text-gray-700 ">
                                 <li>
-                                    <strong>I. Join Us:</strong> <Link href="/signup" className="text-green-600 hover:underline">Sign up</Link> and become part of the Farmers' Konnect network.
+                                    <strong>I. Join Us:</strong> <p  onClick={register} className="text-green-600 hover:underline">Sign up</p> and become part of the Farmers' Konnect network.
                                 </li>
                                 <li>
                                     <strong>II. Learn and Grow:</strong> <Link href="/blogs/1" className="text-green-600 hover:underline">Participate</Link> in our training programs and follow GAP protocols.

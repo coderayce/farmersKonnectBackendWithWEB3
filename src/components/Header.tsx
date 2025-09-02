@@ -7,6 +7,8 @@ import Image from "next/image";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import fontawesome from '../(icons)/fontawesome';
 import { Button, Menu, Modal, Title, Text } from '@mantine/core';
+import { login, register } from '@/utils/getStarted';
+
 export default function Header() {
     const [isClient, setIsClient] = useState(false);
 
@@ -23,7 +25,7 @@ export default function Header() {
         top: '0'
 
     });
-    
+
     const [lastScrollY, setLastScrollY] = useState(0);
     const [opened, setOpened] = useState(false);
     const [firstblogid, setFirstBlogId] = useState<any>(1);
@@ -136,23 +138,12 @@ export default function Header() {
                         </a>
 
                         {isClient && (
-                            <>
-                                {user ? (
-                                    <button
-                                        onClick={logout}
-                                        className="ml-4 hidden lg:flex w-fit py-1 px-2 rounded-sm cursor-pointer border-[1px] border-[#16A34A] bg-white text-[14px]"
-                                    >
-                                        Logout
-                                    </button>
-                                ) : (
-                                    <button
-                                        onClick={() => setOpened(true)}
-                                        className="ml-4 hidden lg:flex w-fit py-1 px-2 rounded-sm cursor-pointer border-[1px] border-[#16A34A] text-[#16A34A] bg-white text-[14px]"
-                                    >
-                                        GET STARTED
-                                    </button>
-                                )}
-                            </>
+                            <button
+                                onClick={register}
+                                className="ml-4 hidden lg:flex w-fit py-1 px-2 rounded-sm cursor-pointer border-[1px] border-[#16A34A] text-[#16A34A] bg-white text-[14px]"
+                            >
+                                GET STARTED
+                            </button>
                         )}
 
 
@@ -167,7 +158,7 @@ export default function Header() {
                         <Menu
                             shadow="md"
                             width="100%"
-                            
+
                             transitionProps={{ transition: 'fade-down', duration: 150 }}
                             styles={{
                                 dropdown: {
@@ -217,41 +208,28 @@ export default function Header() {
                                 </Menu.Item>
 
                                 {isClient && (
-                                    user ? (
-                                        <Menu.Item pt="md">
+
+                                    <Menu.Item pt="md">
+                                        <div className="flex justify-between w-full">
                                             <Button
-                                                onClick={logout}
+                                                onClick={login}
                                                 variant="outline"
                                                 color="#ffff"
                                                 c="#FFFF"
                                             >
-                                                Logout
+                                                Login
                                             </Button>
-                                        </Menu.Item>
-                                    ) : (
-                                        <Menu.Item pt="md">
-                                            <div className="flex justify-between w-full">
-                                                <Button
+                                            <Button
+                                                onClick={register}
+                                                variant="filled"
+                                                color="#ffff"
+                                                c="#16A34A"
+                                            >
+                                                GET STARTED
+                                            </Button>
+                                        </div>
 
-                                                    variant="outline"
-                                                    color="#ffff"
-                                                    c="#FFFF"
-                                                >
-                                                    Login
-                                                </Button>
-                                                <Button
-
-                                                    variant="filled"
-                                                    color="#ffff"
-                                                    c="#16A34A"
-                                                >
-                                                    GET STARTED
-                                                </Button>
-                                            </div>
-
-                                        </Menu.Item>
-
-                                    )
+                                    </Menu.Item>
                                 )}
 
 
