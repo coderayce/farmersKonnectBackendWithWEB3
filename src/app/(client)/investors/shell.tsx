@@ -19,7 +19,7 @@ export default function Shell() {
             <div className="relative h-[50vh] md:h-[50vh] lg:h-[60vh] w-full mx-auto bg-white">
                 <div className="overflow-hidden rounded-b-[50px] lg:rounded-b-[100px] bg-white bg-cover bg-no-repeat w-full h-full">
                     <Image
-                        src="https://cdn.open-pr.com/L/a/La04865458_g.jpg"
+                        src="/images/investors.jpeg"
                         fill
                         className="object-cover transition duration-300 ease-in-out rounded-b-[50px] lg:rounded-b-[100px]"
                         alt="Farmers in field"
@@ -62,12 +62,67 @@ export default function Shell() {
                     <h2 className="text-2xl font-semibold text-gray-800 mb-8 fade-in-delay">A Profitable, Sustainable, and Effortless Agribusiness Investment Opportunity</h2>
 
                     <div className="relative  w-full mb-10 rounded-lg overflow-hidden">
-                        <img
+                        {/* <img
                             src="https://www.zionmarketresearch.com/content/uploadedimages/global-edible-oils-market-size.png"
                             height="auto"
                             className="object-cover rounded-sm"
                             alt="Canola Field"
-                        />
+                        /> */}
+                          <div dangerouslySetInnerHTML={{ __html: `<div style="max-width: 900px;  font-family: 'Segoe UI', sans-serif; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <thead style="background-color: #4CAF50; color: white;">
+                                    <tr>
+                                        <th style="padding: 12px 16px; text-align: left;">Category</th>
+                                        <th style="padding: 12px 16px; text-align: left;">Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="background-color: #f9f9f9;">
+                                        <td style="padding: 12px 16px;">🌍 <strong>Global Market Value (2022)</strong></td>
+                                        <td style="padding: 12px 16px;"><strong style="color: #1e88e5;">USD 212.6 Billion</strong></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px;">📈 <strong>Projected Market (2027)</strong></td>
+                                        <td style="padding: 12px 16px;"><strong style="color: #388e3c;">USD 268.9 Billion</strong></td>
+                                    </tr>
+                                    <tr style="background-color: #f9f9f9;">
+                                        <td style="padding: 12px 16px;">📊 <strong>CAGR (2022–2027)</strong></td>
+                                        <td style="padding: 12px 16px;"><span style="color: #f57c00;">10.2%</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px;">🇰🇪 <strong>Kenya’s Edible Oil Demand</strong></td>
+                                        <td style="padding: 12px 16px;"><strong>900,000 MT/year</strong></td>
+                                    </tr>
+                                    <tr style="background-color: #f9f9f9;">
+                                        <td style="padding: 12px 16px;">🌿 <strong>Current Local Production</strong></td>
+                                        <td style="padding: 12px 16px;"><span style="color: #e53935;">80,000 MT</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px;">⚠️ <strong>Annual Deficit</strong></td>
+                                        <td style="padding: 12px 16px;"><strong style="color: #d32f2f;">820,000 MT</strong></td>
+                                    </tr>
+                                    <tr style="background-color: #f9f9f9;">
+                                        <td style="padding: 12px 16px;">💰 <strong>Deficit Value</strong></td>
+                                        <td style="padding: 12px 16px;"><strong style="color: #2e7d32;">Ksh 100–160 Billion/year</strong> <span style="color: #888;">(10–20% variable)</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px;">🏛️ <strong>Govt Initiative</strong></td>
+                                        <td style="padding: 12px 16px;">NCBP will <strong>buy all local production</strong> to reduce import reliance</td>
+                                    </tr>
+                                    <tr style="background-color: #f9f9f9;">
+                                        <td style="padding: 12px 16px;">🌍 <strong>Unused Arable Land (Africa)</strong></td>
+                                        <td style="padding: 12px 16px;">Africa holds <strong style="color: #6a1b9a;">65%</strong> of global unused arable land</td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 12px 16px;">🇰🇪 <strong>Kenya’s Share of Africa’s Unused Land</strong></td>
+                                        <td style="padding: 12px 16px;"><strong style="color: #00897b;">~13%</strong></td>
+                                    </tr>
+                                    
+                                </tbody>
+                            </table>
+                        </div>` }} />
+                        
+
                     </div>
 
                     <h3 className="text-2xl font-bold text-green-800 mb-6">Why Invest in Canola Farming?:</h3>

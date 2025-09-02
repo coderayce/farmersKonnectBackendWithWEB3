@@ -32,7 +32,7 @@ export default function Footer() {
                     <div className="list">
                         <Link href="/contract-farming">Contract Farming</Link>
                          <Link href="/investors">Investors</Link>
-                        <a href="#">Land Leasing</a>
+                        <Link href="/listings">Land Leasing</Link>
                     </div>
 
                 </div>

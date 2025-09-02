@@ -29,8 +29,9 @@ const geistMono = localFont({
 
 
 export const metadata: Metadata = {
-  title: "Farmers` Konnect",
-  description: "Farmers` Konnect",
+  title: "Farmers' Konnect - Transforming Farming through Contract Farming for Oil Crops",
+  description: "Explore the world of contract farming, sustainable investments, and the future of canola farming with Farmers' Konnect. Secure your future with premium farming opportunities.",
+  keywords: "contract farming, oil crops, canola farming, sustainable farming, agriculture investment, Farmers' Konnect, agricultural opportunities, canola oil, farming future"
 };
 
 export default function RootLayout({

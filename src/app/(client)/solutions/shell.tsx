@@ -19,8 +19,8 @@ export default function Shell() {
     const slides = [
         {
             id: 1,
-            title: "Seed Solutions",
-            description: "Creating a bridge between farmers and the seed value chain.",
+            title: "Farm inputs provision",
+            description: "We provide our farmers with high value seeds, fertilizer and pesticides.",
             image: "/images/canola-seeds.webp",
 
         },
