@@ -1,4 +1,4 @@
-'use client'
+
 
 import { Metadata } from "next/types";
 import Shell from "./Shell";
