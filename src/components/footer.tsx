@@ -14,13 +14,12 @@ export default function Footer() {
                     <div className="list">
                         <Link href="/" className='flex gap-2 items-center'>
                             <Image
-                                src="/images/logo.png"
+                                src="/images/white-logo.png"
                                 alt="Logo"
-                                width={50}
+                                width={150}
                                 height={50}
                                 className="object-cover transition duration-300 ease-in-out hover:scale-110 p-0"
                             />
-                            <Title order={3} className='inline-title capitalize'>Farmers' konnect</Title>
                         </Link>
 
                         <div><strong>Working hours:</strong><br />Mon – Fri - 8:00am – 5:00pm<br />Sat - 8:30am – 1:00pm</div>
