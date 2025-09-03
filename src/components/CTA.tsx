@@ -66,7 +66,7 @@ export default function CTA() {
             <div className="fixed bottom-0 left-0 right-0 md:hidden bg-gray-100 border-t border-gray-150 shadow-lg pb-1 z-[100000]"  >
                 <div className="flex items-center justify-between px-3 py-2 max-w-7xl mx-auto"  >
                     <div className="flex flex-col mr-2"  >
-                        <span className="text-[#16A34A] font-bold text-xs pb-1 uppercase">Become an investor?</span>
+                        <span className="text-[#16A34A] font-bold text-xs pb-1 uppercase">Wish to get into contract with us?</span>
                         <span className="text-black font-bold text-xs leading-tight">CALL NOW FOR</span>
                         <span className="text-black font-bold text-xs leading-tight uppercase">OFFLINE enquiries</span>
                     </div>
