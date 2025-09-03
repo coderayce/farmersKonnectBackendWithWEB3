@@ -222,9 +222,9 @@ export default function HomeShell({ blogs }: any) {
         <div className="absolute inset-0 bg-black/40 rounded-b-[50px] lg:rounded-b-[100px]" />
         <div className="absolute bottom-6 w-full lg:bottom-10 text-white px-4 sm:px-6 lg:px-8"> {/* Added responsive padding */}
           <div className="flex flex-col items-center justify-center w-full gap-2 sm:gap-4"> {/* Increased gap for small screens */}
-            <div className="w-[200px] sm:w-[268px] h-[30px] border border-white text-white text-xs sm:text-sm font-semibold tracking-wide flex items-center justify-center text-center"> {/* Responsive width for the badge */}
+            {/* <div className="w-[200px] sm:w-[268px] h-[30px] border border-white text-white text-xs sm:text-sm font-semibold tracking-wide flex items-center justify-center text-center">
               WE ARE FARMERS' KONNECT
-            </div>
+            </div> */}
             <Title order={2} component="h1" className="text-xl sm:text-3xl md:text-4xl lg:text-5xl text-center font-extrabold leading-tight">Transforming farming through contract farming for oil crops 🌱</Title> {/* Responsive font sizes, h1 for SEO */}
           </div>
         </div>
