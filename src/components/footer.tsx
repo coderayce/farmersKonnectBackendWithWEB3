@@ -22,7 +22,7 @@ export default function Footer() {
                             />
                             <Title order={3} className='inline-title capitalize'>Farmers' konnect</Title>
                         </Link>
-                        
+
                         <div><strong>Working hours:</strong><br />Mon – Fri - 8:00am – 5:00pm<br />Sat - 8:30am – 1:00pm</div>
                     </div>
 
@@ -31,7 +31,7 @@ export default function Footer() {
                     <h3>SERVICES</h3>
                     <div className="list">
                         <Link href="/contract-farming">Contract Farming</Link>
-                         <Link href="/investors">Investors</Link>
+                        <Link href="/investors">Investors</Link>
                         <Link href="/listings">Land Leasing</Link>
                     </div>
 
@@ -51,15 +51,16 @@ export default function Footer() {
                     <div className="list">
                         <a href="tel:+254703363464"><i className="fas fa-phone"></i> +254703363464</a>
                         <a href="mailto:omar@farmerskonnect.org"><i className="fas fa-envelope"></i> omar@farmerskonnect.org</a>
-                         <a href="mailto:info@farmerskonnect.org"><i className="fas fa-envelope"></i> info@farmerskonnect.org</a>
+                        <a href="mailto:info@farmerskonnect.org"><i className="fas fa-envelope"></i> info@farmerskonnect.org</a>
                         <SocialLinks />
                     </div>
 
                 </div>
             </div>
             <div className="footer-bottom bg-green-800">
-                &copy; 2024 Farmers' Konnect
+                &copy; {new Date().getFullYear()} Farmers' Konnect
             </div>
+
 
             {/* <div className="homepage-sticky-search d-lg-none noBg">
                 <div className="row">

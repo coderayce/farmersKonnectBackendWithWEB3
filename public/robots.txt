@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Allow: /about/
+Allow: /blogs/1/
+Allow: /contract-farming/
+Allow: /solutions/
+Allow: /investors/
+Allow: /listings/
+
+Sitemap: https://farmerskonnect.org/sitemap.xml

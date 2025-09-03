@@ -58,8 +58,8 @@ export default function Shell() {
                 </div>
 
                 <div className="my-8">
-                    <h1 className="text-4xl font-bold text-green-900 mb-4 fade-in">Invest in Kenya's Edible Oil Future with Canola, Sunflower & More.</h1>
-                    <h2 className="text-2xl font-semibold text-gray-800 mb-8 fade-in-delay">A Profitable, Sustainable, and Effortless Agribusiness Investment Opportunity</h2>
+                    <h1 className="text-2xl font-bold text-green-900 mb-4 fade-in">Invest in Kenya's Edible Oil Future with Canola, Sunflower & More.</h1>
+                    <h2 className="text-lg font-semibold text-gray-800 mb-8 fade-in-delay">A Profitable, Sustainable, and Effortless Agribusiness Investment Opportunity</h2>
 
                     <div className="relative  w-full mb-10 rounded-lg overflow-hidden">
                         {/* <img
