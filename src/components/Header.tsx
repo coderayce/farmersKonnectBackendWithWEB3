@@ -111,11 +111,11 @@ export default function Header() {
                         <Image
                             src="/images/logo.png"
                             alt="Logo"
-                            width={50}
-                            height={50}
+                            width={100}
+                            height={30}
                             className="object-cover transition duration-300 ease-in-out hover:scale-110 p-0"
                         />
-                        <Title order={3} className='inline-title capitalize'>Farmers' konnect</Title>
+
                     </Link>
                     <nav>
                         <div className="navbar2" id="navbar2">
