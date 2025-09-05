@@ -69,7 +69,7 @@ const SoilTesting = () => {
 
            <h3 className="text-xl font-bold text-green-700 mb-4">  {soilTestingInfo.title}</h3>
 
-            <p className="text-lg leading-relaxed text-gray-600 mb-6">
+            <p className=" leading-relaxed text-gray-600 mb-6">
                 {soilTestingInfo.description}
             </p>
 
@@ -83,33 +83,33 @@ const SoilTesting = () => {
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">Meet Our Expert</h3>
+                <h3 className="text-xl font-medium text-gray-700 mb-4">Meet Our Expert</h3>
                 <div className="bg-blue-50 p-4 rounded-lg shadow-md">
-                    <p className="text-lg text-gray-700">
+                    <p className=" text-gray-700">
                         <strong>Eric Nchaamba</strong>, our experienced agronomist and advisory team member, leads our soil testing program. Eric works closely with farmers to interpret soil test results and develop practical, sustainable recommendations tailored to their specific needs. His dedication and expertise help our clients get the most out of their land.
                     </p>
                 </div>
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">Overview</h3>
-                <p className="text-lg text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">Overview</h3>
+                <p className=" text-gray-600 leading-relaxed">
                     {soilTestingInfo.details.overview}
                 </p>
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">
                     Importance of Soil Testing
                 </h3>
-                <p className="text-lg text-gray-600 leading-relaxed">
+                <p className=" text-gray-600 leading-relaxed">
                     {soilTestingInfo.details.importance}
                 </p>
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">Benefits</h3>
-                <ul className="list-disc list-inside space-y-2 text-lg text-gray-600">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">Benefits</h3>
+                <ul className="list-disc list-inside space-y-2  text-gray-600">
                     {soilTestingInfo.details.benefits.map((benefit, index) => (
                         <li key={index}>{benefit}</li>
                     ))}
@@ -117,7 +117,7 @@ const SoilTesting = () => {
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">
                     Testing Services
                 </h3>
                 {soilTestingInfo.details.testingServices.map((service, index) => (
@@ -125,17 +125,17 @@ const SoilTesting = () => {
                         <h4 className="text-xl font-semibold text-gray-700">
                             {service.service}
                         </h4>
-                        <p className="text-lg text-gray-600">{service.description}</p>
+                        <p className=" text-gray-600">{service.description}</p>
                     </div>
                 ))}
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">How It Works</h3>
-                <p className="text-lg text-gray-600 leading-relaxed">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">How It Works</h3>
+                <p className=" text-gray-600 leading-relaxed">
                     {soilTestingInfo.details.howItWorks}
                 </p>
-                <ul className="list-decimal list-inside space-y-2 text-lg text-gray-600">
+                <ul className="list-decimal list-inside space-y-2  text-gray-600">
                     {soilTestingInfo.details.process.map((step, index) => (
                         <li key={index}>{step}</li>
                     ))}
@@ -143,8 +143,8 @@ const SoilTesting = () => {
             </div>
 
             <div className="mb-8">
-                <h3 className="text-2xl font-medium text-gray-700 mb-4">Ideal For</h3>
-                <ul className="list-disc list-inside space-y-2 text-lg text-gray-600">
+                <h3 className="text-xl font-medium text-gray-700 mb-4">Ideal For</h3>
+                <ul className="list-disc list-inside space-y-2  text-gray-600">
                     {soilTestingInfo.details.idealFor.map((item, index) => (
                         <li key={index}>{item}</li>
                     ))}
