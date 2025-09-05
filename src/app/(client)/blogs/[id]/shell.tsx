@@ -55,9 +55,9 @@ export default function Shell({ blogs }: any) {
 
             <div className="p-[20px] mt-[50px] overflow-hidden flex gap-4 justify-center relative w-full">
                 <div className="w-full md:w-[80%]">
-                    <div className="flex flex-col gap-4 fade-left justify-center px-4 sm:px-6 lg:px-8" ref={fadeLeftRef}>
+                    <div className="flex flex-col gap-4  justify-center px-0 sm:px-6 lg:px-8">
                         <div className="w-full flex flex-col gap-4">
-                            <div className="text-black">
+                            <div className="">
                                 <div dangerouslySetInnerHTML={{ __html: currentBlog?.mainContent }} />
                             </div>
                         </div>

@@ -34,10 +34,7 @@ export default function CTA() {
                             <div className="bg-white/95 backdrop-blur-sm border-b border-gray-200 shadow-lg py-2"  >
                                 <div className="container mx-auto px-4"  ><div className="flex items-center justify-between gap-4"  >
                                     <div className="flex items-center gap-4"  >
-                                        <div className="hidden sm:block"  >
-                                            <div className="text-gray-600 font-semibold"  >Become an investor</div>
-
-                                        </div>
+                                       
                                         <div className="flex items-center gap-2 bg-yellow-100 px-3 py-1.5 rounded-lg"  >
                                             <span className="text-yellow-800 font-medium text-sm">Get in contract with us</span>
 
