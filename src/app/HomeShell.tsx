@@ -236,19 +236,19 @@ export default function HomeShell({ blogs }: any) {
         </Title>
         <div className="flex flex-col md:flex-row md:justify-center lg:justify-between gap-4">
           {/* Card 1 */}
-          <div ref={fadeLeftRef} className=" fade-left p-6 h-[300px] w-full md:w-[45%] lg:w-[30%] bg-green-50 shadow-sm rounded-sm border-1 border-green-100 flex justify-between flex-col">
+          <div ref={fadeLeftRef} className="fade-left p-6 h-[300px] w-full md:w-[45%] lg:w-[30%] bg-green-50 shadow-sm rounded-sm border-1 border-green-100 flex justify-between flex-col">
             <Title order={3} py="sm" className="text-center uppercase">
-              Contract farming
+              Contract Farming
             </Title>
-            <Text size="md" >
-              Secure your contract and unlock endless opportunities to expand your market with premium quality products, expert support, and guaranteed growth for long-term success.
+            <Text size="md">
+              Unlock long-term success through contract farming. Secure a reliable contract and gain access to premium markets. We provide expert support and high-quality products to ensure consistent growth and profitability.
             </Text>
             <div className="flex justify-center">
               <Link
                 href="/contract-farming"
                 className="w-fit bg-green-800 text-white text-center uppercase py-3 px-8 text-sm font-semibold hover:bg-green-900 transition rounded-sm"
               >
-                I want to get in contract
+                Learn More
               </Link>
             </div>
           </div>
@@ -256,39 +256,40 @@ export default function HomeShell({ blogs }: any) {
           {/* Card 2 */}
           <div className="p-6 h-[300px] w-full md:w-[45%] lg:w-[30%] bg-green-50 shadow-sm rounded-sm border-1 border-green-100 flex justify-between flex-col">
             <Title order={3} py="sm" className="text-center uppercase">
-              Invest in Farms
+              We Farm for You
             </Title>
-            <Text size="md" >
-              Secure your future with sustainable farming investments tailored for you. Build long-term success by investing in agriculture that promotes growth, security, and environmental responsibility.
+            <Text size="md">
+              Want to invest in farming without the hassle? Choose your crop, select a location, invest your capital, and we handle the rest! After harvest, you get your share of the profits while we manage everything from start to finish.
             </Text>
             <div className="flex justify-center">
               <Link
                 href="/investors"
                 className="w-fit bg-green-800 text-white text-center uppercase py-3 px-8 text-sm font-semibold hover:bg-green-900 transition rounded-sm"
               >
-                I invest in farms
+                Know More
               </Link>
             </div>
           </div>
 
           {/* Card 3 */}
-          <div ref={fadeUpRef} className=" fade-up p-6 h-[300px] w-full md:w-[45%] lg:w-[30%] bg-green-50 shadow-sm rounded-sm border-1 border-green-100 flex justify-between flex-col">
+          <div ref={fadeUpRef} className="fade-up p-6 h-[300px] w-full md:w-[45%] lg:w-[30%] bg-green-50 shadow-sm rounded-sm border-1 border-green-100 flex justify-between flex-col">
             <Title order={3} py="sm" className="text-center uppercase">
-              Agriculture Enthusiast
+              Agronomy Services
             </Title>
-            <Text size="md" >
-              Learn and explore the endless possibilities in modern agriculture, where innovation meets opportunity.
+            <Text size="md">
+              Our expert agronomy services provide you with the knowledge and tools needed to maximize crop yields and optimize farm management. Whether you're new to agriculture or looking to enhance your skills, we offer tailored solutions for success.
             </Text>
             <div className="flex justify-center">
               <Link
-                href="/listings"
+                href="/solutions"
                 className="w-fit bg-green-800 text-white text-center uppercase py-3 px-8 text-sm font-semibold hover:bg-green-900 transition rounded-sm"
               >
-                I am interested in agriculture
+                Show more
               </Link>
             </div>
           </div>
         </div>
+
       </div>
 
       <LandToLease />
